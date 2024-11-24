@@ -8,6 +8,6 @@ This plugin allows you to integrate your [Olarm](https://olarm.co) alarm system 
 
 - [Installation](https://github.com/imprisonedmind/homebridge-ws-olarm-plugin/wiki/Installation)
 - [Configuration](https://github.com/imprisonedmind/homebridge-ws-olarm-plugin/wiki/Configuration)
-- [Usage](Usage.md)
+- [Usage](https://github.com/imprisonedmind/homebridge-ws-olarm-plugin/wiki/Usage)
 - [Troubleshooting](Troubleshooting.md)
 - [Development](Development.md)
