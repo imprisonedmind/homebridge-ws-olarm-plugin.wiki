@@ -1,5 +1,3 @@
-# Troubleshooting
-
 This page provides solutions to common issues you might encounter.
 
 ## Common Issues
