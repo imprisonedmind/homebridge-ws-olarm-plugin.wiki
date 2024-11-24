@@ -1,22 +1,13 @@
-# Olarm WebSocket Homebridge Plugin
+# Homebridge WS Olarm Plugin
 
-Welcome to the **Olarm WebSocket Homebridge Plugin** wiki! This plugin integrates your Olarm alarm system with Homebridge, allowing you to control and monitor your alarm system through HomeKit-enabled devices.
+Welcome to the **Homebridge WS Olarm Plugin** wiki!
 
----
+This plugin allows you to integrate your [Olarm](https://olarm.co) alarm system with Homebridge, enabling you to control and monitor your alarm system using HomeKit-enabled apps and devices.
 
 ## Contents
 
-- [Installation](Installation)
-- [Configuration](Configuration)
-- [Usage](Usage)
-- [Troubleshooting](Troubleshooting)
-- [Changelog](Changelog)
-- [Contributing](Contributing)
-- [License](License)
-- [Acknowledgements](Acknowledgements)
-- [Advanced Configuration](Advanced-Configuration)
-- [Development](Development)
-- [API Reference](API-Reference)
-- [FAQ](FAQ)
-
----
+- [Installation](Installation.md)
+- [Configuration](Configuration.md)
+- [Usage](Usage.md)
+- [Troubleshooting](Troubleshooting.md)
+- [Development](Development.md)
