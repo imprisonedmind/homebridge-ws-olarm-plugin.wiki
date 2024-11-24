@@ -1,5 +1,3 @@
-# Installation
-
 Follow these steps to install the Homebridge WS Olarm Plugin.
 
 ## Prerequisites
