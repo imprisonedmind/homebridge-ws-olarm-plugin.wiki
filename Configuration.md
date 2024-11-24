@@ -1,5 +1,3 @@
-# Configuration
-
 To configure the Homebridge WS Olarm Plugin, you need to update your Homebridge `config.json` file.
 
 ## Configuration Fields
