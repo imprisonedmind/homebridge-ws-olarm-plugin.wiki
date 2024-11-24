@@ -1,5 +1,3 @@
-# Development
-
 This page provides information for developers interested in contributing to the plugin.
 
 ## Prerequisites
