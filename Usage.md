@@ -1,3 +1,21 @@
+## Note
+The plugin will automatically scan all devices on your Olarm account and pull in their areas. Each area will be created as a separate accessory.
+
+Note that HomeKit forces 4 alarm states: `Home`, `Away`, `Night` and `Off` which as of writing can't be customised. Hence, the states have been mapped to the following:
+
+
+| Apple | Olarm    |
+|-------|----------|
+| Away  | Armed    |
+| Night | Sleep    |
+| Home  | Stay     |
+| Off   | Disarmed |
+
+
+Triggered / alarm activated states are still being tested.
+
+---
+
 After installing and configuring the plugin, your Olarm alarm system should be available in HomeKit-enabled apps.
 
 ## Features
