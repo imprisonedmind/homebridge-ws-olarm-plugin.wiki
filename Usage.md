@@ -1,5 +1,3 @@
-# Usage
-
 After installing and configuring the plugin, your Olarm alarm system should be available in HomeKit-enabled apps.
 
 ## Features
